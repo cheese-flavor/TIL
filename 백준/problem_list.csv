@@ -14,21 +14,21 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 1075,나누기,4,DAY001,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1075
 1100,하얀 칸,4,DAY001,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1100
 1032,명령 프롬프트,5,DAY001,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1032
-1008,,1,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1008
-2338,,1,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2338
-2438,,1,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2438
-2475,,1,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2475
-2743,,1,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2743
-13866,,2,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/13866
-19698,,2,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/19698
-31403,,2,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/31403
-25628,,2,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/25628
-1284,,3,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1284
-1598,,3,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1598
-2010,,3,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2010
-1076,,4,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1076
-1152,,4,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1152
-1037,,5,DAY002,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1037
+1008,A/B,1,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1008
+2338,긴자리 계산,1,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2338
+2438,별 찍기 - 1,1,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2438
+2475,검증수,1,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2475
+2743,단어 길이 재기,1,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2743
+13866,팀 나누기,2,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/13866
+19698,헛간 청약,2,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/19698
+31403,A + B - C,2,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/31403
+25628,햄버거 만들기,2,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/25628
+1284,집 주소,3,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1284
+1598,꼬리를 무는 숫자 나열,3,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1598
+2010,플러그,3,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2010
+1076,저항,4,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1076
+1152,단어의 개수,4,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1152
+1037,약수,5,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1037
 2557,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2557
 2558,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2558
 2739,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2739
