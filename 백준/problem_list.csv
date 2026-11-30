@@ -29,11 +29,11 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 1076,저항,4,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1076
 1152,단어의 개수,4,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1152
 1037,약수,5,DAY002,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1037
-2557,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2557
-2558,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2558
-2739,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2739
-2741,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2741
-2742,,1,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2742
+2557,"Hello World",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2557
+2558,"A+B - 2",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2558
+2739,"구구단",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2739
+2741,"N 찍기",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2741
+2742,"기찍 N",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2742
 13752,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/13752
 10768,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/10768
 11943,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11943
@@ -44,33 +44,33 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 1159,,4,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1159
 1173,,4,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1173
 1110,,5,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1110
-2744,,1,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2744
-2753,,1,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2753
-3003,,1,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/3003
-4101,,1,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/4101
-4999,,1,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/4999
-11282,,2,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11282
-11283,,2,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11283
-15700,,2,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/15700
-27110,,2,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/27110
-2455,,3,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2455
-2476,,3,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2476
-2490,,3,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2490
-1212,,4,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1212
-1225,,4,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1225
-1145,,5,DAY004,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1145
-5522,,1,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5522
-5717,,1,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5717
-8393,,1,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/8393
-9086,,1,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9086
-9498,,1,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9498
-31867,,2,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/31867
-28352,,2,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/28352
-5575,,2,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5575
-29807,,2,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/29807
-2501,,3,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2501
-2506,,3,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2506
-2525,,3,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2525
-1233,,4,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1233
-1252,,4,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1252
-1157,,5,DAY005,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1157
+2744,"대소문자 바꾸기",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2744
+2753,"윤년",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2753
+3003,"킹, 퀸, 룩, 비숍, 나이트, 폰",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/3003
+4101,"크냐?",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/4101
+4999,"아!",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/4999
+11282,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11282
+11283,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11283
+15700,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/15700
+27110,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/27110
+2455,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2455
+2476,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2476
+2490,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2490
+1212,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1212
+1225,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1225
+1145,,5,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1145
+5522,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5522
+5717,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5717
+8393,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/8393
+9086,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9086
+9498,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9498
+31867,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/31867
+28352,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/28352
+5575,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5575
+29807,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/29807
+2501,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2501
+2506,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2506
+2525,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2525
+1233,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1233
+1252,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1252
+1157,,5,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1157

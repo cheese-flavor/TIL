@@ -1,6 +1,31 @@
 # 브론즈 전수 학습 커리큘럼
 
-## 배정 기준
+## 현행 배정 기준 (2026-11-30 개편)
+
+- DAY005부터 난이도별 전수 완료형: Bronze V → IV → III → II → I.
+- DAY001~004 기존 풀이 기록 보존. DAY004에서 해결한 Bronze V 5문제(2744, 2753, 3003, 4101, 4999)는 재출제 제외. 상위 난이도 미착수 초안은 해당 단계로 이월.
+- 하루 1~2시간, 동일 난이도 내 무작위 혼합, 유형 미공개. 실제 시간에 따라 분량 조정.
+- BOJ 원본 ID 및 현재 solved.ac 레벨, 계정 기해결 여부, Python 제출 가능 여부를 확인해 출제. 기해결은 제외, 제한 문제 별도 관리.
+- 각 난이도의 해결 가능한 대상 전수 완료 확인 후 다음 단계로 진입.
+
+| 단계 | 일일 권장 목표 |
+|---|---:|
+| Bronze V | 15 |
+| Bronze IV | 12 |
+| Bronze III | 10 |
+| Bronze II | 8 |
+| Bronze I | 6 |
+
+### Bronze V 시작 기준
+
+- 사용자 제공 solved.ac 업적 화면: 42/212 (19.81%), 잔여 170문제.
+- 화면에 DAY004 정답이 포함되었는지 미확인. 중복 차감하지 않으며, 최신 업적 및 실제 미해결 ID로 확인.
+- 170문제가 모두 대상이면 DAY005~015 각 15문제, DAY016 5문제(총 12회) 예상.
+- 전체 미해결 ID와 업적 집계 범위/BOJ·Python 대상 일치 여부 미검증. 회차별 ID 확정은 목록 확보 후 진행.
+- 아래 이전 혼합형 배정은 이력 보존용. DAY005 이후 신규 출제 기준으로 사용하지 않음.
+- 기존 혼합형 자동 배정 도구는 현행 방식 수정 및 검증 전 사용 중단.
+
+## 이전 혼합형 배정 기준 (이력 보존)
 
 | 회차 | B5 | B4 | B3 | B2 | B1 | 합계 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -16,7 +41,7 @@
 - 새 문제/난이도 변경은 기준 목록과 분리. 미해결은 기존 번호 유지, 후속 회차 이월 표기.
 - 알고리즘 태그·유형은 사전 공개하지 않음.
 
-## 초기 배정 (기존 계획 보존)
+## 이전 초기 배정 (기존 계획 보존)
 
 DAY001~002는 각각 15문제 학습 완료(사용자 정답 확인). DAY003~005는 잠정 배정이며 모든 난이도는 기존 계획값으로 최신 확인 전임.
 
@@ -28,7 +53,7 @@ DAY001~002는 각각 15문제 학습 완료(사용자 정답 확인). DAY003~005
 | DAY004 | [2744](https://acmicpc.net/problem/2744), [2753](https://acmicpc.net/problem/2753), [3003](https://acmicpc.net/problem/3003), [4101](https://acmicpc.net/problem/4101), [4999](https://acmicpc.net/problem/4999) | [11282](https://acmicpc.net/problem/11282), [11283](https://acmicpc.net/problem/11283), [15700](https://acmicpc.net/problem/15700), [27110](https://acmicpc.net/problem/27110) | [2455](https://acmicpc.net/problem/2455), [2476](https://acmicpc.net/problem/2476), [2490](https://acmicpc.net/problem/2490) | [1212](https://acmicpc.net/problem/1212), [1225](https://acmicpc.net/problem/1225) | [1145](https://acmicpc.net/problem/1145) | 잠정 |
 | DAY005 | [5522](https://acmicpc.net/problem/5522), [5717](https://acmicpc.net/problem/5717), [8393](https://acmicpc.net/problem/8393), [9086](https://acmicpc.net/problem/9086), [9498](https://acmicpc.net/problem/9498) | [31867](https://acmicpc.net/problem/31867), [28352](https://acmicpc.net/problem/28352), [5575](https://acmicpc.net/problem/5575), [29807](https://acmicpc.net/problem/29807) | [2501](https://acmicpc.net/problem/2501), [2506](https://acmicpc.net/problem/2506), [2525](https://acmicpc.net/problem/2525) | [1233](https://acmicpc.net/problem/1233), [1252](https://acmicpc.net/problem/1252) | [1157](https://acmicpc.net/problem/1157) | 잠정 |
 
-## 전체 모집단 집계
+## 이전 전체 모집단 집계 및 도구 기록
 
 | 레벨 | 전체 문제 수 | 초기 후보 |
 |---|---:|---:|
