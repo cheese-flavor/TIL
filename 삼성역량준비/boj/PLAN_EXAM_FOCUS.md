@@ -3,11 +3,13 @@
 - 2026-12-02 수정: Day 07은 12-02의 짧은 기존 문제 복습 전용, 마감 뒤 같은 날 별도 채팅에서 Day 08 시작. Day 09는 12-03. 12-04 이후 CodeTree 일정은 이전 배정 유지. 시험 12-13.
 - Day 06까지 BOJ 20/45 정답(사용자 보고), 잔여 25개 중 Gold II 이하 우선 18개(9개씩) 및 Gold I 이상 예비 7개(기존 계획 등급 기준). 기존 정답 재배정 없음. 이전 Day 07 추가 정답이 있으면 사용자 확인 후 조정. 전체 통합 85개(잠정 대응표) 및 이전 계획과 기록 보존.
 - 신규 20개 희망이었으나 기존 45문제 범위에서 Gold I 이상을 모두 제외하면 18개만 남으므로 9개씩 배정. 외부 문제를 임의 추가하지 않음. 기존 계획 등급으로 분류했고 현재 solved.ac 개별 티어 확인은 제한됨. 안내 시 재확인하며 Gold I 이상은 제외. 유형·태그·자료구조·힌트 사전 공개 금지.
-- CodeTree 12-04~10 2025→2024→2023→2022년 32개, 12-11~12 2026 상/하반기 각 4개 및 전체 복습. 시험일 신규 학습 없음. 기존 코드트리 Day 1~5 및 BOJ 완료 기록 보존.
+- CodeTree 12-04~10 2022→2023→2024→2025년 32개, 12-11~12 2026 상/하반기 각 4개 및 전체 복습. 시험일 신규 학습 없음. 기존 코드트리 Day 1~5 및 BOJ 완료 기록 보존.
 
 - 2026-12-03 추가 결정: Day 09 마지막 두 문제는 기존 미해결 후보 중 최근 기출인 23288(2021 하반기)·21609(2021 상반기), Gold I 이상 제외 조건 유지. 이후 미해결 BOJ는 시험 후 진행. Day 10부터 기존 CodeTree 배정만 진행하며 아래 과거 배정표와 완료 기록 보존.
 
 - 2026-12-04 마감 결정: Day 09는 5문제 정답으로 종료(BOJ 누적 27/45, 사용자 보고). 21609는 시간 관계로 미시도, 잔여 18개 모두 시험 이후 학습 대상으로 보존. Day 10은 새 채팅에서 기존 CodeTree 2025년 배정으로 시작. 기존 CodeTree Day 1~5 기록 및 Day 10~18 배정 유지.
+
+- 2026-12-04 Day 10 사용자 결정: 2022→2023→2024→2025→2026년 순서로 변경. Day 10~16은 연도 내 기존 계획 레벨 오름차순(동일 레벨 기존 순서 유지), 32문제 및 일별 수량 유지. Day 17~18 2026년 일정과 기존 정답·과거 학습 기록 보존. 앞선 2025년 시작 결정은 이 변경으로 대체.
 
 ## 학습 진행
 
@@ -32,13 +34,13 @@
 | Day 07 | 2026-12-02 | BOJ 복습 | 0 | 기존 20문제 구조 복습 |
 | Day 08 | 2026-12-02 | BOJ | 9 | Gold III |
 | Day 09 | 2026-12-03 | BOJ | 9 | Gold II |
-| Day 10 | 2026-12-04 | CodeTree | 5 | 2025년 |
-| Day 11 | 2026-12-05 | CodeTree | 5 | 2025년 → 2024년 |
-| Day 12 | 2026-12-06 | CodeTree | 5 | 2024년 |
-| Day 13 | 2026-12-07 | CodeTree | 5 | 2024년 → 2023년 |
-| Day 14 | 2026-12-08 | CodeTree | 4 | 2023년 |
-| Day 15 | 2026-12-09 | CodeTree | 4 | 2022년 |
-| Day 16 | 2026-12-10 | CodeTree | 4 | 2022년 |
+| Day 10 | 2026-12-04 | CodeTree | 5 | 2022년 |
+| Day 11 | 2026-12-05 | CodeTree | 5 | 2022년 → 2023년 |
+| Day 12 | 2026-12-06 | CodeTree | 5 | 2023년 |
+| Day 13 | 2026-12-07 | CodeTree | 5 | 2023년 → 2024년 |
+| Day 14 | 2026-12-08 | CodeTree | 4 | 2024년 |
+| Day 15 | 2026-12-09 | CodeTree | 4 | 2025년 |
+| Day 16 | 2026-12-10 | CodeTree | 4 | 2025년 |
 | Day 17 | 2026-12-11 | CodeTree | 4 | 2026 상반기 |
 | Day 18 | 2026-12-12 | CodeTree | 4 | 2026 하반기 |
 | 시험 | 2026-12-13 | - | 0 | 시험 |
@@ -81,68 +83,68 @@
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [택배 하차](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) | L12 | 2025년 | 90~120분 |
-| 2 | [민트 초코 우유](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/mint-choco-milk/description) | L12 | 2025년 | 90~120분 |
-| 3 | [AI 로봇청소기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ai-robot/description) | L13 | 2025년 | 30~45분 |
-| 4 | [개구리의 여행](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/frog-journey/description) | L13 | 2025년 | 30~45분 |
-| 5 | [미생물 연구](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/microbial-research/description) | L13 | 2025년 | 30~45분 |
+| 1 | [나무박멸](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tree-kill-all/description) | L12 | 2022년 | 90~120분 |
+| 2 | [예술성](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/artistry/description) | L13 | 2022년 | 90~120분 |
+| 3 | [싸움땅](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/battle-ground/description) | L14 | 2022년 | 30~45분 |
+| 4 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) | L14 | 2022년 | 30~45분 |
+| 5 | [술래잡기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/hide-and-seek/description) | L15 | 2022년 | 30~45분 |
 
 ### Day 11 — 2026-12-05 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [여왕 개미](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/queen-ant/description) | L13 | 2025년 | 90~120분 |
-| 2 | [해적 선장 코디](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/pirate-captain-coddy/description) | L14 | 2025년 | 90~120분 |
-| 3 | [가로등 설치](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/street-light-installation/description) | L15 | 2025년 | 30~45분 |
-| 4 | [고대 문명 유적 탐사](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ancient-ruin-exploration/description) | L12 | 2024년 | 30~45분 |
-| 5 | [마법의 숲 탐색](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/magical-forest-exploration/description) | L13 | 2024년 | 30~45분 |
+| 1 | [꼬리잡기놀이](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tail-catch-play/description) | L15 | 2022년 | 90~120분 |
+| 2 | [산타의 선물 공장 2](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory-2/description) | L16 | 2022년 | 90~120분 |
+| 3 | [산타의 선물 공장](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory/description) | L17 | 2022년 | 30~45분 |
+| 4 | [메이즈 러너](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/maze-runner/description) | L13 | 2023년 | 30~45분 |
+| 5 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) | L13 | 2023년 | 30~45분 |
 
 ### Day 12 — 2026-12-06 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [코드트리 투어](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-tour/description) | L14 | 2024년 | 90~120분 |
-| 2 | [미지의 공간 탈출](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/escape-unknown-space/description) | L14 | 2024년 | 90~120분 |
-| 3 | [메두사와 전사들](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/medusa-and-warriors/description) | L15 | 2024년 | 30~45분 |
-| 4 | [색깔 트리](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/color-tree/description) | L17 | 2024년 | 30~45분 |
-| 5 | [코드트리 등산 게임](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mountain-climbing-games/description) | L18 | 2024년 | 30~45분 |
+| 1 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) | L14 | 2023년 | 90~120분 |
+| 2 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) | L15 | 2023년 | 90~120분 |
+| 3 | [토끼와 경주](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rabit-and-race/description) | L15 | 2023년 | 30~45분 |
+| 4 | [코드트리 채점기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-judger/description) | L16 | 2023년 | 30~45분 |
+| 5 | [코드트리 메신저](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-messenger/description) | L17 | 2023년 | 30~45분 |
 
 ### Day 13 — 2026-12-07 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [코드트리 DB](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-db/description) | L19 | 2024년 | 90~120분 |
-| 2 | [메이즈 러너](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/maze-runner/description) | L13 | 2023년 | 90~120분 |
-| 3 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) | L13 | 2023년 | 30~45분 |
-| 4 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) | L14 | 2023년 | 30~45분 |
-| 5 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) | L15 | 2023년 | 30~45분 |
+| 1 | [코드트리 오마카세](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-omakase/description) | L18 | 2023년 | 90~120분 |
+| 2 | [고대 문명 유적 탐사](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ancient-ruin-exploration/description) | L12 | 2024년 | 90~120분 |
+| 3 | [마법의 숲 탐색](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/magical-forest-exploration/description) | L13 | 2024년 | 30~45분 |
+| 4 | [코드트리 투어](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-tour/description) | L14 | 2024년 | 30~45분 |
+| 5 | [미지의 공간 탈출](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/escape-unknown-space/description) | L14 | 2024년 | 30~45분 |
 
 ### Day 14 — 2026-12-08 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [토끼와 경주](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rabit-and-race/description) | L15 | 2023년 | 90~120분 |
-| 2 | [코드트리 채점기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-judger/description) | L16 | 2023년 | 90~120분 |
-| 3 | [코드트리 메신저](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-messenger/description) | L17 | 2023년 | 30~45분 |
-| 4 | [코드트리 오마카세](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-omakase/description) | L18 | 2023년 | 30~45분 |
+| 1 | [메두사와 전사들](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/medusa-and-warriors/description) | L15 | 2024년 | 90~120분 |
+| 2 | [색깔 트리](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/color-tree/description) | L17 | 2024년 | 90~120분 |
+| 3 | [코드트리 등산 게임](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mountain-climbing-games/description) | L18 | 2024년 | 30~45분 |
+| 4 | [코드트리 DB](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-db/description) | L19 | 2024년 | 30~45분 |
 
 ### Day 15 — 2026-12-09 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [나무박멸](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tree-kill-all/description) | L12 | 2022년 | 90~120분 |
-| 2 | [예술성](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/artistry/description) | L13 | 2022년 | 90~120분 |
-| 3 | [싸움땅](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/battle-ground/description) | L14 | 2022년 | 30~45분 |
-| 4 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) | L14 | 2022년 | 30~45분 |
+| 1 | [택배 하차](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) | L12 | 2025년 | 90~120분 |
+| 2 | [민트 초코 우유](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/mint-choco-milk/description) | L12 | 2025년 | 90~120분 |
+| 3 | [AI 로봇청소기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ai-robot/description) | L13 | 2025년 | 30~45분 |
+| 4 | [개구리의 여행](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/frog-journey/description) | L13 | 2025년 | 30~45분 |
 
 ### Day 16 — 2026-12-10 (CodeTree)
 
 | 순서 | 문제 | 난이도(계획) | 기출 연도/회차 | 권장 시간 |
 | --- | --- | --- | --- | --- |
-| 1 | [술래잡기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/hide-and-seek/description) | L15 | 2022년 | 90~120분 |
-| 2 | [꼬리잡기놀이](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tail-catch-play/description) | L15 | 2022년 | 90~120분 |
-| 3 | [산타의 선물 공장 2](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory-2/description) | L16 | 2022년 | 30~45분 |
-| 4 | [산타의 선물 공장](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory/description) | L17 | 2022년 | 30~45분 |
+| 1 | [미생물 연구](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/microbial-research/description) | L13 | 2025년 | 90~120분 |
+| 2 | [여왕 개미](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/queen-ant/description) | L13 | 2025년 | 90~120분 |
+| 3 | [해적 선장 코디](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/pirate-captain-coddy/description) | L14 | 2025년 | 30~45분 |
+| 4 | [가로등 설치](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/street-light-installation/description) | L15 | 2025년 | 30~45분 |
 
 ### Day 17 — 2026-12-11 (CodeTree)
 
