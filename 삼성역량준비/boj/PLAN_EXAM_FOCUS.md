@@ -19,7 +19,7 @@
 | Day | 날짜 | 범위 | 신규 대표 수 |
 | --- | --- | --- | ---: |
 | Day 11 | 2026-12-05 | 2022년 → 2023년 | 3 |
-| Day 12 | 2026-12-06 | 2023년 | 3 |
+| Day 12 | 2026-12-06 | 2023년 / 코드트리 빵 복습 우선 | 3 + 이월 1 |
 | Day 13 | 2026-12-07 | 2024년 | 3 |
 | Day 14 | 2026-12-08 | 2024년 → 2025년 | 3 |
 | Day 15 | 2026-12-09 | 2025년 | 2 |
@@ -39,6 +39,9 @@
 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) | L15 | 2023년 상반기 오전 1번 | 90~120분 |
 
 ### Day 12 — 2026-12-06
+
+- Day 11 마감 결정: 싸움땅·코드트리 빵 정답(사용자 보고), 포탑 부수기 미시도. Day 12는 코드트리 빵 복습(역방향 BFS, 거리 반환, 시간별 3단계, 동률 및 들여쓰기)부터 시작하고 포탑 부수기 우선 진행. 이후 기존 배정 순서 유지, 시간 부족 시 이후 Day 이월.
+- 이월: [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) / L15(계획 기준) / 2023 상반기 오전 1번 / 90~120분. 아래 기존 3개는 유지하며 4개 전부 완료를 강제하지 않음.
 
 | 문제 | 난이도(기존 카탈로그) | 기출 회차 | 권장 시간 |
 | --- | --- | --- | --- |
@@ -93,9 +96,9 @@
 | --- | --- | --- | --- | --- | --- |
 | 2022 상반기 오전 | [예술성](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/artistry/description) (2번) | L13 | 정답(사용자 보고) | [술래잡기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/hide-and-seek/description) (1번) | L15 |
 | 2022 상반기 오후 | [나무박멸](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tree-kill-all/description) (2번) | L12 | 정답(사용자 보고) | [꼬리잡기놀이](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tail-catch-play/description) (1번) | L15 |
-| 2022 하반기 오전 | [싸움땅](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/battle-ground/description) (1번) | L14 | 예정 | [산타의 선물 공장](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory/description) (2번) | L17 |
-| 2022 하반기 오후 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) (1번) | L14 | 예정 | [산타의 선물 공장 2](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory-2/description) (2번) | L16 |
-| 2023 상반기 오전 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) (1번) | L15 | 예정 | [토끼와 경주](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rabit-and-race/description) (2번) | L15 |
+| 2022 하반기 오전 | [싸움땅](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/battle-ground/description) (1번) | L14 | 정답(사용자 보고) | [산타의 선물 공장](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory/description) (2번) | L17 |
+| 2022 하반기 오후 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) (1번) | L14 | 정답(사용자 보고) | [산타의 선물 공장 2](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory-2/description) (2번) | L16 |
+| 2023 상반기 오전 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) (1번) | L15 | Day 12 이월 | [토끼와 경주](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rabit-and-race/description) (2번) | L15 |
 | 2023 상반기 오후 | [메이즈 러너](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/maze-runner/description) (1번) | L13 | 예정 | [코드트리 채점기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-judger/description) (2번) | L16 |
 | 2023 하반기 오전 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) (1번) | L13 | 예정 | [코드트리 메신저](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-messenger/description) (2번) | L17 |
 | 2023 하반기 오후 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) (1번) | L14 | 예정 | [코드트리 오마카세](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-omakase/description) (2번) | L18 |
