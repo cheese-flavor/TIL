@@ -1,11 +1,11 @@
 # 삼성코테 BOJ·CodeTree 통합 학습 진도
 
 - 학습 과정: **12-13 시험 / Day 11~18 회차별 1문제 정답 전략**. [현행 최종 계획](PLAN_EXAM_FOCUS.md) 우선(12-05 수정).
-- 현재 상태: **Day 11 진행 중(2026-12-05) / 싸움땅 정답, 코드트리 빵 다음**
+- 현재 상태: **Day 11 마감(부분 완료, 싸움땅·코드트리 빵 정답) / Day 12 시작 대기**
 - 학습 규칙: [CHAT_GUIDE.md](CHAT_GUIDE.md)
-- 배정: 통합 85개(잠정 대응표), 정답 30개 제외 잔여 55개. BOJ 잔여 18개 시험 후. CodeTree 40개 중 회차별 대표 20개(3개 정답, 잔여 17개), 추가 후보 20개. Day 16 전체 복습, Day 17~18 2026년 대표 2개씩 및 전체 복습.
+- 배정: 통합 85개(잠정 대응표), 정답 31개 제외 잔여 54개. BOJ 잔여 18개 시험 후. CodeTree 40개 중 회차별 대표 20개(4개 정답, 잔여 16개), 추가 후보 20개. Day 16 전체 복습, Day 17~18 2026년 대표 2개씩 및 전체 복습.
 - 백준 채점 정답: **27문제 기록됨** (사용자 정답 보고 기준; 독립 채점 검증 미수행)
-- 전체 진도: 정답 확인 **30/85문제(35.3%)**, 학습 진행 **30/85문제(35.3%)**. BOJ 정답 **27/45**(18개 남음), 학습 **27/45**(18개 미학습), CodeTree 정답 **3/40**(37개 남음). 기존 CodeTree 학습 기록은 별도 보존.
+- 전체 진도: 정답 확인 **31/85문제(36.5%)**, 학습 진행 **31/85문제(36.5%)**. BOJ 정답 **27/45**(18개 남음), 학습 **27/45**(18개 미학습), CodeTree 정답 **4/40**(36개 남음). 기존 CodeTree 학습 기록은 별도 보존.
 - Day 01 solved.ac 수동 갱신: 미확인
 - Day 02 solved.ac 수동 갱신: 미확인
 - Day 03 solved.ac 수동 갱신: 미확인
@@ -15,6 +15,7 @@
 - Day 08 solved.ac 수동 갱신: 미확인
 - Day 09 solved.ac 수동 갱신: 미확인
 - Day 10 solved.ac 수동 갱신: 미확인
+- Day 11 solved.ac 수동 갱신: 미확인
 - 확인 방법: 사용자가 지정 플랫폼에 직접 제출하고 정답 결과를 채팅에 보고; `BOJ 정답(사용자 보고)` 또는 `CodeTree 정답(사용자 보고)`로 명시. 미해결은 정답 집계에 넣지 않음.
 - 이전 CodeTree 자료: `삼성역량준비/`의 기존 PLAN/solutions와 `TIL/codetree/` 보존
 
@@ -67,6 +68,8 @@
 
 | 11 | 2026-12-05 | [싸움땅](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/battle-ground/description) | L14 (계획 기준) | **CodeTree 정답(사용자 보고)** / 독립 검증 미수행 | [코드·리뷰](solutions/day11/codetree/battle-ground/README.md) |
 
+| 11 | 2026-12-05~06 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) | L14 (계획 기준) | **CodeTree 정답(사용자 보고)** / 제출 원문 미확보·들여쓰기 수정 복원 | [코드·리뷰](solutions/day11/codetree/codetree-mon-bread/README.md) |
+
 ## Day 진행표
 
 | Day | 문제 수 | 진도 | 비고 |
@@ -81,8 +84,8 @@
 | [Day 08 (BOJ)](solutions/day08/README.md) | 9문제 후보 / 2문제 정답 | **마감 (부분 완료)** | 15684·15685 정답(사용자 보고), 7개 이월 |
 | [Day 09 (BOJ)](solutions/day09/README.md) | 16문제 후보 / 5문제 정답 | **마감 (부분 완료)** | 16235·16236·17142·17779·23288 정답(사용자 보고), 21609 미시도·시험 후 이월 |
 | [Day 10 (CodeTree)](solutions/day10/README.md) | 5문제 후보 / 2문제 정답 | 마감 (부분 완료) | 2026-12-04~05 · 나무박멸·예술성 정답(사용자 보고), 3개 미시도 이월 후보 |
-| [Day 11 (CodeTree)](solutions/day11/README.md) | 3문제 대표 / 1문제 정답 | 진행 중 | 싸움땅 정답(사용자 보고), 코드트리 빵 다음 |
-| Day 12 (CodeTree) | 3문제 대표 | 예정 | 2026-12-06 · 2023년 |
+| [Day 11 (CodeTree)](solutions/day11/README.md) | 3문제 대표 / 2문제 정답 | **마감 (부분 완료)** | 싸움땅·코드트리 빵 정답(사용자 보고), 포탑 부수기 이월 |
+| Day 12 (CodeTree) | 기존 3문제 대표 + 이월 1 / 복습 1 | 예정 | 코드트리 빵 복습 → 포탑 부수기 우선 → 기존 배정 순서 유지, 시간 부족 시 이월 |
 | Day 13 (CodeTree) | 3문제 대표 | 예정 | 2026-12-07 · 2024년 |
 | Day 14 (CodeTree) | 3문제 대표 | 예정 | 2026-12-08 · 2024년 → 2025년 |
 | Day 15 (CodeTree) | 2문제 대표 | 예정 | 2026-12-09 · 2025년 |
@@ -93,7 +96,9 @@
 
 ## 이월 및 재풀이 목록
 
-- Day 10 미시도: 싸움땅 Day 11 정답(사용자 보고), 코드트리 빵 다음, 술래잡기는 예술성 정답 회차의 추가 후보로 보존. 실제 정답 집계 제외.
+- Day 11 마감 사용자 결정: Day 12 첫 순서 코드트리 빵 복습(역방향 BFS, 반환값, 동률, 시간별 처리), 다음 포탑 부수기(미시도) 이월. 기존 Day 12 배정은 삭제하지 않음. 시간 부족 시 이후 Day로 이월.
+
+- Day 10 미시도: 싸움땅·코드트리 빵 Day 11 정답(사용자 보고), 술래잡기는 예술성 정답 회차의 추가 후보로 보존. 실제 정답 집계 제외.
 
 - BOJ Gold I 이상 예비 7개: [5373 큐빙](https://acmicpc.net/problem/5373) · [21611 마법사 상어와 블리자드](https://acmicpc.net/problem/21611) · [23289 온풍기 안녕!](https://acmicpc.net/problem/23289) · [23290 마법사 상어와 복제](https://acmicpc.net/problem/23290) · [23291 어항 정리](https://acmicpc.net/problem/23291) · [13460 구슬 탈출 2](https://acmicpc.net/problem/13460) · [17143 낚시왕](https://acmicpc.net/problem/17143); 미학습 상태 보존, 시험 후 진행.
 
