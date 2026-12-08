@@ -1,11 +1,11 @@
 # 삼성코테 BOJ·CodeTree 통합 학습 진도
 
 - 학습 과정: **12-13 시험 / Day 11~18 회차별 1문제 정답 전략**. [현행 최종 계획](PLAN_EXAM_FOCUS.md) 우선(12-05 수정).
-- 현재 상태: **Day 12 마감(부분 완료, 포탑 부수기·메이즈 러너 정답) / Day 13 시작 대기**
+- 현재 상태: **Day 13 마감(부분 완료, 왕실의 기사 대결·루돌프의 반란 정답, 구현 복습 13/16) / Day 14 시작 대기**
 - 학습 규칙: [CHAT_GUIDE.md](CHAT_GUIDE.md)
-- 배정: 통합 85개(잠정 대응표), 정답 33개 제외 잔여 52개. BOJ 잔여 18개 시험 후. CodeTree 40개 중 회차별 대표 20개(6개 정답, 잔여 14개), 추가 후보 20개. Day 16 전체 복습, Day 17~18 2026년 대표 2개씩 및 전체 복습.
+- 배정: 통합 85개(잠정 대응표), 정답 35개 제외 잔여 50개. BOJ 잔여 18개 시험 후. CodeTree 40개 중 회차별 대표 20개(8개 정답, 잔여 12개), 추가 후보 20개. Day 16 전체 복습, Day 17~18 2026년 대표 2개씩 및 전체 복습.
 - 백준 채점 정답: **27문제 기록됨** (사용자 정답 보고 기준; 독립 채점 검증 미수행)
-- 전체 진도: 정답 확인 **33/85문제(38.8%)**, 학습 진행 **33/85문제(38.8%)**. BOJ 정답 **27/45**(18개 남음), 학습 **27/45**(18개 미학습), CodeTree 정답 **6/40**(34개 남음). 기존 CodeTree 학습 기록은 별도 보존.
+- 전체 진도: 정답 확인 **35/85문제(41.2%)**, 학습 진행 **35/85문제(41.2%)** (정답 기준; 고대 문명 유적 탐사 해석 진행 별도). BOJ 정답 **27/45**(18개 남음), 학습 **27/45**(18개 미학습), CodeTree 정답 **8/40**(32개 남음). 기존 CodeTree 학습 기록은 별도 보존.
 - Day 01 solved.ac 수동 갱신: 미확인
 - Day 02 solved.ac 수동 갱신: 미확인
 - Day 03 solved.ac 수동 갱신: 미확인
@@ -17,6 +17,7 @@
 - Day 10 solved.ac 수동 갱신: 미확인
 - Day 11 solved.ac 수동 갱신: 미확인
 - Day 12 solved.ac 수동 갱신: 미확인
+- Day 13 solved.ac 수동 갱신: 미확인
 - 확인 방법: 사용자가 지정 플랫폼에 직접 제출하고 정답 결과를 채팅에 보고; `BOJ 정답(사용자 보고)` 또는 `CodeTree 정답(사용자 보고)`로 명시. 미해결은 정답 집계에 넣지 않음.
 - 이전 CodeTree 자료: `삼성역량준비/`의 기존 PLAN/solutions와 `TIL/codetree/` 보존
 
@@ -74,6 +75,10 @@
 | 12 | 2026-12-06~07 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) | L15 (저장소 기록) | **CodeTree 정답(사용자 보고)** / Passed 커밋 확인, 독립 채점 미수행 | [코드·리뷰](solutions/day12/codetree/destroy-the-turret/README.md) |
 | 12 | 2026-12-07 | [메이즈 러너](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/maze-runner/description) | L13 (저장소 기록) | **CodeTree 정답(사용자 보고)** / Passed 커밋 확인, 독립 채점 미수행 | [코드·리뷰](solutions/day12/codetree/maze-runner/README.md) |
 
+| 13 | 2026-12-07 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) | L13 (계획 기준) | **CodeTree 정답(사용자 보고)** / 기존 Passed 커밋 확인(64ms, 17MB), 독립 채점 미수행 | [코드·리뷰](solutions/day13/codetree/royal-knight-duel/README.md) |
+| 13 | 2026-12-07 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) | L14 (계획 기준) | **CodeTree 정답(사용자 보고)** / 기존 Passed 커밋 확인(222ms, 18MB), 독립 채점 미수행 | [코드·리뷰](solutions/day13/codetree/rudolph-rebellion/README.md) |
+| 13 | 2026-12-07~08 | [고대 문명 유적 탐사](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ancient-ruin-exploration/description) | L12 (계획 기준) | 문제 해석·설계 일부 / 미정답, Day 14 이월 | [Day 13 요약](solutions/day13/README.md) |
+
 ## Day 진행표
 
 | Day | 문제 수 | 진도 | 비고 |
@@ -90,8 +95,8 @@
 | [Day 10 (CodeTree)](solutions/day10/README.md) | 5문제 후보 / 2문제 정답 | 마감 (부분 완료) | 2026-12-04~05 · 나무박멸·예술성 정답(사용자 보고), 3개 미시도 이월 후보 |
 | [Day 11 (CodeTree)](solutions/day11/README.md) | 3문제 대표 / 2문제 정답 | **마감 (부분 완료)** | 싸움땅·코드트리 빵 정답(사용자 보고), 포탑 부수기 이월 |
 | [Day 12 (CodeTree)](solutions/day12/README.md) | 4문제 후보 / 2문제 정답 / 복습 1 | **마감 (부분 완료)** | 포탑 부수기·메이즈 러너 정답, 왕실의 기사 대결·루돌프의 반란 Day 13 이월 |
-| Day 13 (CodeTree) | 이월 2 + 기존 대표 3 후보 | 예정 | 2026-12-07 · 이월 우선 → 기존 배정 → 마감 누적 구현 복습, 시간 부족 시 이월 |
-| Day 14 (CodeTree) | 3문제 대표 | 예정 | 2026-12-08 · 2024년 → 2025년 |
+| [Day 13 (CodeTree)](solutions/day13/README.md) | 2문제 정답 / 구현 복습 13/16 | **마감 (부분 완료)** | 2026-12-07~08 · 고대 문명 유적 탐사 해석 후 이월, 나머지 2개 미시도 |
+| Day 14 (CodeTree) | 이월 3 + 기존 대표 3 후보 | 예정 | 2026-12-08 · 고대 문명 유적 탐사 우선, 하루 2~3문제 목표, 복습 보호 |
 | Day 15 (CodeTree) | 2문제 대표 | 예정 | 2026-12-09 · 2025년 |
 | Day 16 (CodeTree) | 0문제 대표 / 누적 복습 | 예정 | 2026-12-10 · 전체 복습·미완료 대표 보완 |
 | Day 17 (CodeTree) | 2문제 대표 | 예정 | 2026-12-11 · 2026 상반기 · 전체 복습 |
@@ -99,6 +104,8 @@
 | 시험 | 0문제 | 예정 | 2026-12-13(일) |
 
 ## 이월 및 재풀이 목록
+
+- Day 13 마감: 왕실의 기사 대결·루돌프의 반란 정답(사용자 보고 및 기존 Passed 커밋 확인). 고대 문명 유적 탐사 해석 중, 마법의 숲 탐색·미지의 공간 탈출 미시도 → Day 14 이후 순차 이월. [누적 복습 기록](solutions/day13/IMPLEMENTATION_REVIEW.md): 13/16 힌트·수정 후 완료, 무힌트 숙련 미검증. 남은 역방향 BFS·경로 복원, 동시 갱신·ID, 방향·순환 좌표 다음 복습으로 이월.
 
 - Day 12 마감: 포탑 부수기·메이즈 러너 정답(사용자 보고 및 GitHub Passed 커밋 확인); 왕실의 기사 대결·루돌프의 반란 Day 13 이월. 코드트리 빵은 개념 복습만 완료, 재구현 보류. [취약 개념 복습 계획](REVIEW_EXAM_FOCUS.md) Day 13부터 적용. 12-07 추가 결정: 문제 풀이 후 마감 누적 구현 복습, BFS·DFS 매일 재작성 및 [구현 패턴 훈련 목록](IMPLEMENTATION_REVIEW.md) 갱신. 기존 Day 11 이월 포탑 부수기 해소.
 

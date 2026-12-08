@@ -2,13 +2,18 @@
 
 - 2026-12-05 사용자 결정: Day 11부터 각 회차(연도·상/하반기·오전/오후)의 2개 중 CodeTree 레벨이 낮은 문제 1개 선택. 동률이면 1번 우선(개별 체감 난도와 다를 수 있음). 2022~2026년 20회차/40문제 중 20개 선별. Day 10의 나무박멸·예술성 정답 2개 포함, 신규 18개. 나머지 20개는 추가 후보. 공식 원시험 문제와 동일함 또는 1문제 정답만으로 합격을 보장하지 않음.
 - 근거: 기존 [문제 카탈로그](../PROBLEMS.md)의 회차·공식 레벨, [CodeTree 기출 목록](https://www.codetree.ai/en/frequent-problems) 공개 검색 결과(12-05). 목록 본문 전체 직접 열람 제한으로 개별 최신 레벨 전수 재검증 미완료. 당일 원문 확인, 변동 시 같은 회차 내 재선정; 기존 정답도 회차 대표로 인정. 동률은 1번 우선, 필요시 사용자 판단으로 교체. 유형·태그·자료구조·접근 힌트·문제 요약 사전 공개 금지.
-- 현재 [진도](PROGRESS.md): BOJ 27/45, CodeTree 6/40 정답(사용자 보고, 독립 채점 확인 아님); 기존 통합 85개 및 BOJ 잔여 18개 시험 후 유지. 기존 Day 01~10 및 과거 CodeTree 기록 변경 없음. 이전 계획은 Git 이력, [시험 직전 계획](PLAN_EXAM_20261213.md), [통합 계획](PLAN_COMBINED_21D.md)에 보존.
+- 현재 [진도](PROGRESS.md): BOJ 27/45, CodeTree 8/40 정답(사용자 보고, 독립 채점 확인 아님); 기존 통합 85개 및 BOJ 잔여 18개 시험 후 유지. 기존 Day 01~10 및 과거 CodeTree 기록 변경 없음. 이전 계획은 Git 이력, [시험 직전 계획](PLAN_EXAM_20261213.md), [통합 계획](PLAN_COMBINED_21D.md)에 보존.
 - 12-05~09: 2022~25년 미완료 대표 14개, 12-10 Day 16: 누적 복습 전용 및 미완료 대표 보완. 12-11~12: 2026년 상/하반기 대표 각 2개 및 전체 복습. 12-13 시험. 대표 정답 우선, 추가 기출은 여유 시간에만 최신 연도부터. 이전 계획의 2026년 4개씩 강제 배정 폐기.
 
 ## Day 12 마감 후 변경 (12-07)
 
 - 포탑 부수기·메이즈 러너 정답(사용자 보고 및 GitHub Passed 커밋 확인, 독립 플랫폼 채점 미수행). 왕실의 기사 대결·루돌프의 반란 Day 13 우선 이월. 기존 배정 유지, 하루 2~3개 목표, 시간 부족 시 계속 이월.
 - [취약 개념 복습 계획](REVIEW_EXAM_FOCUS.md) 적용: 신규·이월 문제 풀이 우선, 매일 마감 40~60분 누적 구현 복습. BFS·DFS 기본 코드 매일 작성, 이전·당일 실패 패턴 직접 재구현 및 기록. [구현 패턴 목록](IMPLEMENTATION_REVIEW.md) 지속 갱신. Day 16 누적 복습 및 Day 17~18 실전 유지.
+
+## Day 13 마감 후 변경 (12-08)
+
+- 왕실의 기사 대결·루돌프의 반란 정답(사용자 보고 및 기존 Passed 커밋 확인). 대표 8/20, 잔여 12개. 고대 문명 유적 탐사 해석 일부 진행 후 이월, 마법의 숲 탐색·미지의 공간 탈출 미시도. Day 14는 이 세 문제 순서로 우선 진행 후 기존 배정 순서 유지; 하루 2~3개 목표, 미완료는 이후 Day 이월. Day 16 복습 및 Day 17~18 실전 보호.
+- [Day 13 복습 기록](solutions/day13/IMPLEMENTATION_REVIEW.md): 13/16 구현 완료(힌트·수정 포함), 독립 숙련 미검증. 다음 복습에서 반복 실패 항목 무힌트 재작성 및 미완료 3개 순환.
 
 ## 운영 규칙
 
@@ -26,7 +31,7 @@
 | Day 11 | 2026-12-05 | 2022년 → 2023년 | 3 |
 | Day 12 | 2026-12-06 | 2023년 / 코드트리 빵 복습 우선 | 3 + 이월 1 |
 | Day 13 | 2026-12-07 | 2024년 | 3 |
-| Day 14 | 2026-12-08 | 2024년 → 2025년 | 3 |
+| Day 14 | 2026-12-08 | 2024년 → 2025년 | 3 + 이월 3 후보 |
 | Day 15 | 2026-12-09 | 2025년 | 2 |
 | Day 16 | 2026-12-10 | 전체 복습·미완료 보충 | 0 |
 | Day 17 | 2026-12-11 | 2026년 상반기 + 전체 복습 | 2 |
@@ -66,6 +71,8 @@
 
 ### Day 14 — 2026-12-08
 
+- Day 13 이월 우선: 고대 문명 유적 탐사(해석 일부) → 마법의 숲 탐색 → 미지의 공간 탈출. 아래 기존 대표는 순서대로 유지하되 모두 당일 완료 강제하지 않음.
+
 | 문제 | 난이도(기존 카탈로그) | 기출 회차 | 권장 시간 |
 | --- | --- | --- | --- |
 | [메두사와 전사들](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/medusa-and-warriors/description) | L15 | 2024년 하반기 오후 1번 | 90~120분 |
@@ -99,7 +106,7 @@
 
 ## 회차별 대표 및 추가 후보 관리표
 
-| 회차 | 우선 대표 | 레벨 | 상태(12-05 기준) | 추가 후보 | 레벨 |
+| 회차 | 우선 대표 | 레벨 | 상태(12-08 기준) | 추가 후보 | 레벨 |
 | --- | --- | --- | --- | --- | --- |
 | 2022 상반기 오전 | [예술성](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/artistry/description) (2번) | L13 | 정답(사용자 보고) | [술래잡기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/hide-and-seek/description) (1번) | L15 |
 | 2022 상반기 오후 | [나무박멸](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tree-kill-all/description) (2번) | L12 | 정답(사용자 보고) | [꼬리잡기놀이](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/tail-catch-play/description) (1번) | L15 |
@@ -107,11 +114,11 @@
 | 2022 하반기 오후 | [코드트리 빵](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mon-bread/description) (1번) | L14 | 정답(사용자 보고) | [산타의 선물 공장 2](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/santa-gift-factory-2/description) (2번) | L16 |
 | 2023 상반기 오전 | [포탑 부수기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/destroy-the-turret/description) (1번) | L15 | 정답(사용자 보고, Day 12) | [토끼와 경주](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rabit-and-race/description) (2번) | L15 |
 | 2023 상반기 오후 | [메이즈 러너](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/maze-runner/description) (1번) | L13 | 정답(사용자 보고, Day 12) | [코드트리 채점기](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-judger/description) (2번) | L16 |
-| 2023 하반기 오전 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) (1번) | L13 | 예정 | [코드트리 메신저](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-messenger/description) (2번) | L17 |
-| 2023 하반기 오후 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) (1번) | L14 | 예정 | [코드트리 오마카세](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-omakase/description) (2번) | L18 |
-| 2024 상반기 오전 | [고대 문명 유적 탐사](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ancient-ruin-exploration/description) (1번) | L12 | 예정 | [코드트리 투어](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-tour/description) (2번) | L14 |
-| 2024 상반기 오후 | [마법의 숲 탐색](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/magical-forest-exploration/description) (1번) | L13 | 예정 | [색깔 트리](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/color-tree/description) (2번) | L17 |
-| 2024 하반기 오전 | [미지의 공간 탈출](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/escape-unknown-space/description) (1번) | L14 | 예정 | [코드트리 DB](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-db/description) (2번) | L19 |
+| 2023 하반기 오전 | [왕실의 기사 대결](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/royal-knight-duel/description) (1번) | L13 | 정답(사용자 보고, Day 13) | [코드트리 메신저](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-messenger/description) (2번) | L17 |
+| 2023 하반기 오후 | [루돌프의 반란](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/rudolph-rebellion/description) (1번) | L14 | 정답(사용자 보고, Day 13) | [코드트리 오마카세](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-omakase/description) (2번) | L18 |
+| 2024 상반기 오전 | [고대 문명 유적 탐사](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/ancient-ruin-exploration/description) (1번) | L12 | 해석 일부, Day 14 이월 | [코드트리 투어](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-tour/description) (2번) | L14 |
+| 2024 상반기 오후 | [마법의 숲 탐색](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/magical-forest-exploration/description) (1번) | L13 | 미시도, Day 14 이후 이월 | [색깔 트리](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/color-tree/description) (2번) | L17 |
+| 2024 하반기 오전 | [미지의 공간 탈출](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/escape-unknown-space/description) (1번) | L14 | 미시도, Day 14 이후 이월 | [코드트리 DB](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-db/description) (2번) | L19 |
 | 2024 하반기 오후 | [메두사와 전사들](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/medusa-and-warriors/description) (1번) | L15 | 예정 | [코드트리 등산 게임](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/codetree-mountain-climbing-games/description) (2번) | L18 |
 | 2025 상반기 오전 | [민트 초코 우유](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/mint-choco-milk/description) (1번) | L12 | 예정 | [개구리의 여행](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/frog-journey/description) (2번) | L13 |
 | 2025 상반기 오후 | [미생물 연구](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/microbial-research/description) (1번) | L13 | 예정 | [여왕 개미](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/queen-ant/description) (2번) | L13 |
