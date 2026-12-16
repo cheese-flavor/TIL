@@ -1,135 +1,197 @@
 # 백준 브론즈 전수 학습
 
-## DAY009부터 하루 30문제
+## DAY009 진행 중 변경 · 2026-12-17
+
+Bronze V → IV → III → II → I 순서로 한 단계씩 완료. 하루 50~100문제 범위에서 난이도별 잔량을 나누고, 이미 푼 문제는 당일 목표에 포함한다. 50개 미만만 남으면 해당 단계만 마무리해도 된다. 이전 혼합 배정은 종료한다.
 
 2026-12-17 로그인 계정 기준 [solved.ac 백준 미해결 목록](https://solved.ac/ko/problems?lv=b5..b1&solved=unsolved&solvable=true&rated=true&oj=boj) 3,106문제. B5 116개, B4 355개, B3 801개, B2 984개, B1 850개. 전체 저지 3,289개 중 다른 저지 183개 제외.
 
 - 채점 가능과 레이팅 획득 가능을 모두 선택. 스트릭 목적의 선별 기준이며 실제 스트릭 반영은 당일 첫 정답 후 프로필에서 확인. 미반영 시 중복 인정 여부와 동기화 상태 확인. 레이팅 미획득 문제의 별도 2차 과정 폐지.
-- 매일 쉬운 난이도부터 10·8·6·4·2개로 시작. B5 종료 후 12·9·6·3개, B4 종료 후 15·10·5개, B3 종료 후 18·12개, 이후 B1 30개. 전환일 부족분은 다음 쉬운 단계부터 충원.
-- 이월 포함 하루 30개 목표. 학습 시간 1~2시간을 기준으로 미완료분은 다음 회차에 우선 배정. 10699는 B5 마지막 회차에 재확인. 제출 제한은 따로 관리하고 해결로 집계하지 않음.
+- 미완료는 같은 난이도 다음 회차로 이월. 미해결 목록과 보류 건을 대조해 현재 단계가 끝난 후에만 다음 단계 시작. Python 제한은 별도 기록하고 정답으로 처리하지 않음.
 - DAY 시작 시 최신 필터와 [학습 이력](problem_list.csv) 대조. 같은 난이도 내 이월 우선, 이후 BOJ 번호 오름차순을 기본으로 선정. 동일 solved.ac 문제와 기해결 제외. Python 제출 제한 발견 시 교체. 변경분은 기준일과 함께 별도 기록.
 - 번호·제목·난이도·직접 링크만 안내. 유형과 풀이 사전 비공개. 사용자 풀이 검토 및 정답 확인 후 다음 문제 진행. 종료 시 원본 코드·리뷰·진도 동기화. 삼성역량준비와 분리.
 
-## DAY009 배정
+## 일자별 계획
 
-2026-12-17 미해결 필터 확인. 이전 B5 24개 초안 대체. 제출 언어 제한은 개별 확인 전.
+DAY009 시작 시점 기준 3,106개. 매일 진행 가정. 실제 진도에 따라 일정 조정. 잔여는 해당 단계의 목표 달성 후 예상치.
 
-- B5 (10) [10718 We love kriii](https://acmicpc.net/problem/10718) · [14581 팬들에게 둘러싸인 홍준](https://acmicpc.net/problem/14581) · [15000 CAPS](https://acmicpc.net/problem/15000) · [15232 Rectangles](https://acmicpc.net/problem/15232) · [15680 연세대학교](https://acmicpc.net/problem/15680) · [15962 새로운 시작](https://acmicpc.net/problem/15962) · [15963 CASIO](https://acmicpc.net/problem/15963) · [15964 이상한 기호](https://acmicpc.net/problem/15964) · [16394 홍익대학교](https://acmicpc.net/problem/16394) · [16430 제리와 톰](https://acmicpc.net/problem/16430)
-- B4 (8) [1264 모음의 개수](https://acmicpc.net/problem/1264) · [2083 럭비 클럽](https://acmicpc.net/problem/2083) · [2439 별 찍기 - 2](https://acmicpc.net/problem/2439) · [2440 별 찍기 - 3](https://acmicpc.net/problem/2440) · [2530 인공지능 시계](https://acmicpc.net/problem/2530) · [2752 세수정렬](https://acmicpc.net/problem/2752) · [3046 R2](https://acmicpc.net/problem/3046) · [4299 AFC 윔블던](https://acmicpc.net/problem/4299)
-- B3 (6) [2442 별 찍기 - 5](https://acmicpc.net/problem/2442) · [2455 지능형 기차](https://acmicpc.net/problem/2455) · [2476 주사위 게임](https://acmicpc.net/problem/2476) · [2490 윷놀이](https://acmicpc.net/problem/2490) · [2501 약수 구하기](https://acmicpc.net/problem/2501) · [2506 점수계산](https://acmicpc.net/problem/2506)
-- B2 (4) [1009 분산처리](https://acmicpc.net/problem/1009) · [1212 8진수 2진수](https://acmicpc.net/problem/1212) · [1225 이상한 곱셈](https://acmicpc.net/problem/1225) · [1233 주사위](https://acmicpc.net/problem/1233)
-- B1 (2) [1145 적어도 대부분의 배수](https://acmicpc.net/problem/1145) · [1157 단어 공부](https://acmicpc.net/problem/1157)
+| 회차 | 예정일 | 난이도 | 목표 | 단계 잔여 |
+|---|---|---|---:|---:|
+| DAY009 | 2026-12-17 | B5 | 60 | 56 |
+| DAY010 | 2026-12-18 | B5 | 56 | 0 |
+| DAY011 | 2026-12-19 | B4 | 71 | 284 |
+| DAY012 | 2026-12-20 | B4 | 71 | 213 |
+| DAY013 | 2026-12-21 | B4 | 71 | 142 |
+| DAY014 | 2026-12-22 | B4 | 71 | 71 |
+| DAY015 | 2026-12-23 | B4 | 71 | 0 |
+| DAY016 | 2026-12-24 | B3 | 67 | 734 |
+| DAY017 | 2026-12-25 | B3 | 67 | 667 |
+| DAY018 | 2026-12-26 | B3 | 67 | 600 |
+| DAY019 | 2026-12-27 | B3 | 67 | 533 |
+| DAY020 | 2026-12-28 | B3 | 67 | 466 |
+| DAY021 | 2026-12-29 | B3 | 67 | 399 |
+| DAY022 | 2026-12-30 | B3 | 67 | 332 |
+| DAY023 | 2026-12-31 | B3 | 67 | 265 |
+| DAY024 | 2027-01-01 | B3 | 67 | 198 |
+| DAY025 | 2027-01-02 | B3 | 66 | 132 |
+| DAY026 | 2027-01-03 | B3 | 66 | 66 |
+| DAY027 | 2027-01-04 | B3 | 66 | 0 |
+| DAY028 | 2027-01-05 | B2 | 62 | 922 |
+| DAY029 | 2027-01-06 | B2 | 62 | 860 |
+| DAY030 | 2027-01-07 | B2 | 62 | 798 |
+| DAY031 | 2027-01-08 | B2 | 62 | 736 |
+| DAY032 | 2027-01-09 | B2 | 62 | 674 |
+| DAY033 | 2027-01-10 | B2 | 62 | 612 |
+| DAY034 | 2027-01-11 | B2 | 62 | 550 |
+| DAY035 | 2027-01-12 | B2 | 62 | 488 |
+| DAY036 | 2027-01-13 | B2 | 61 | 427 |
+| DAY037 | 2027-01-14 | B2 | 61 | 366 |
+| DAY038 | 2027-01-15 | B2 | 61 | 305 |
+| DAY039 | 2027-01-16 | B2 | 61 | 244 |
+| DAY040 | 2027-01-17 | B2 | 61 | 183 |
+| DAY041 | 2027-01-18 | B2 | 61 | 122 |
+| DAY042 | 2027-01-19 | B2 | 61 | 61 |
+| DAY043 | 2027-01-20 | B2 | 61 | 0 |
+| DAY044 | 2027-01-21 | B1 | 50 | 800 |
+| DAY045 | 2027-01-22 | B1 | 50 | 750 |
+| DAY046 | 2027-01-23 | B1 | 50 | 700 |
+| DAY047 | 2027-01-24 | B1 | 50 | 650 |
+| DAY048 | 2027-01-25 | B1 | 50 | 600 |
+| DAY049 | 2027-01-26 | B1 | 50 | 550 |
+| DAY050 | 2027-01-27 | B1 | 50 | 500 |
+| DAY051 | 2027-01-28 | B1 | 50 | 450 |
+| DAY052 | 2027-01-29 | B1 | 50 | 400 |
+| DAY053 | 2027-01-30 | B1 | 50 | 350 |
+| DAY054 | 2027-01-31 | B1 | 50 | 300 |
+| DAY055 | 2027-02-01 | B1 | 50 | 250 |
+| DAY056 | 2027-02-02 | B1 | 50 | 200 |
+| DAY057 | 2027-02-03 | B1 | 50 | 150 |
+| DAY058 | 2027-02-04 | B1 | 50 | 100 |
+| DAY059 | 2027-02-05 | B1 | 50 | 50 |
+| DAY060 | 2027-02-06 | B1 | 50 | 0 |
 
-## 일자별 목표
+## DAY009 · Bronze V 60문제
 
-12월 18일부터 매일 학습하는 가정. 잔여는 목표 달성 시 예상치. DAY010 이후는 수량 계획이며 문제 번호는 각 회차 시작 시 최신 목록으로 확정. 휴식이나 미완료 발생 시 일정 순연.
+변경 시점까지 10718, 14581, 15000 해결 확인. 4번째부터 진행.
 
-| 회차 | 예정일 | B5 | B4 | B3 | B2 | B1 | 합계 | 종료 후 잔여 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| DAY009 | 2026-12-18 | 10 | 8 | 6 | 4 | 2 | 30 | 3076 |
-| DAY010 | 2026-12-19 | 10 | 8 | 6 | 4 | 2 | 30 | 3046 |
-| DAY011 | 2026-12-20 | 10 | 8 | 6 | 4 | 2 | 30 | 3016 |
-| DAY012 | 2026-12-21 | 10 | 8 | 6 | 4 | 2 | 30 | 2986 |
-| DAY013 | 2026-12-22 | 10 | 8 | 6 | 4 | 2 | 30 | 2956 |
-| DAY014 | 2026-12-23 | 10 | 8 | 6 | 4 | 2 | 30 | 2926 |
-| DAY015 | 2026-12-24 | 10 | 8 | 6 | 4 | 2 | 30 | 2896 |
-| DAY016 | 2026-12-25 | 10 | 8 | 6 | 4 | 2 | 30 | 2866 |
-| DAY017 | 2026-12-26 | 10 | 8 | 6 | 4 | 2 | 30 | 2836 |
-| DAY018 | 2026-12-27 | 10 | 8 | 6 | 4 | 2 | 30 | 2806 |
-| DAY019 | 2026-12-28 | 10 | 8 | 6 | 4 | 2 | 30 | 2776 |
-| DAY020 | 2026-12-29 | 6 | 12 | 6 | 4 | 2 | 30 | 2746 |
-| DAY021 | 2026-12-30 | 0 | 12 | 9 | 6 | 3 | 30 | 2716 |
-| DAY022 | 2026-12-31 | 0 | 12 | 9 | 6 | 3 | 30 | 2686 |
-| DAY023 | 2027-01-01 | 0 | 12 | 9 | 6 | 3 | 30 | 2656 |
-| DAY024 | 2027-01-02 | 0 | 12 | 9 | 6 | 3 | 30 | 2626 |
-| DAY025 | 2027-01-03 | 0 | 12 | 9 | 6 | 3 | 30 | 2596 |
-| DAY026 | 2027-01-04 | 0 | 12 | 9 | 6 | 3 | 30 | 2566 |
-| DAY027 | 2027-01-05 | 0 | 12 | 9 | 6 | 3 | 30 | 2536 |
-| DAY028 | 2027-01-06 | 0 | 12 | 9 | 6 | 3 | 30 | 2506 |
-| DAY029 | 2027-01-07 | 0 | 12 | 9 | 6 | 3 | 30 | 2476 |
-| DAY030 | 2027-01-08 | 0 | 12 | 9 | 6 | 3 | 30 | 2446 |
-| DAY031 | 2027-01-09 | 0 | 12 | 9 | 6 | 3 | 30 | 2416 |
-| DAY032 | 2027-01-10 | 0 | 12 | 9 | 6 | 3 | 30 | 2386 |
-| DAY033 | 2027-01-11 | 0 | 12 | 9 | 6 | 3 | 30 | 2356 |
-| DAY034 | 2027-01-12 | 0 | 12 | 9 | 6 | 3 | 30 | 2326 |
-| DAY035 | 2027-01-13 | 0 | 12 | 9 | 6 | 3 | 30 | 2296 |
-| DAY036 | 2027-01-14 | 0 | 12 | 9 | 6 | 3 | 30 | 2266 |
-| DAY037 | 2027-01-15 | 0 | 12 | 9 | 6 | 3 | 30 | 2236 |
-| DAY038 | 2027-01-16 | 0 | 12 | 9 | 6 | 3 | 30 | 2206 |
-| DAY039 | 2027-01-17 | 0 | 12 | 9 | 6 | 3 | 30 | 2176 |
-| DAY040 | 2027-01-18 | 0 | 12 | 9 | 6 | 3 | 30 | 2146 |
-| DAY041 | 2027-01-19 | 0 | 12 | 9 | 6 | 3 | 30 | 2116 |
-| DAY042 | 2027-01-20 | 0 | 3 | 18 | 6 | 3 | 30 | 2086 |
-| DAY043 | 2027-01-21 | 0 | 0 | 15 | 10 | 5 | 30 | 2056 |
-| DAY044 | 2027-01-22 | 0 | 0 | 15 | 10 | 5 | 30 | 2026 |
-| DAY045 | 2027-01-23 | 0 | 0 | 15 | 10 | 5 | 30 | 1996 |
-| DAY046 | 2027-01-24 | 0 | 0 | 15 | 10 | 5 | 30 | 1966 |
-| DAY047 | 2027-01-25 | 0 | 0 | 15 | 10 | 5 | 30 | 1936 |
-| DAY048 | 2027-01-26 | 0 | 0 | 15 | 10 | 5 | 30 | 1906 |
-| DAY049 | 2027-01-27 | 0 | 0 | 15 | 10 | 5 | 30 | 1876 |
-| DAY050 | 2027-01-28 | 0 | 0 | 15 | 10 | 5 | 30 | 1846 |
-| DAY051 | 2027-01-29 | 0 | 0 | 15 | 10 | 5 | 30 | 1816 |
-| DAY052 | 2027-01-30 | 0 | 0 | 15 | 10 | 5 | 30 | 1786 |
-| DAY053 | 2027-01-31 | 0 | 0 | 15 | 10 | 5 | 30 | 1756 |
-| DAY054 | 2027-02-01 | 0 | 0 | 15 | 10 | 5 | 30 | 1726 |
-| DAY055 | 2027-02-02 | 0 | 0 | 15 | 10 | 5 | 30 | 1696 |
-| DAY056 | 2027-02-03 | 0 | 0 | 15 | 10 | 5 | 30 | 1666 |
-| DAY057 | 2027-02-04 | 0 | 0 | 15 | 10 | 5 | 30 | 1636 |
-| DAY058 | 2027-02-05 | 0 | 0 | 15 | 10 | 5 | 30 | 1606 |
-| DAY059 | 2027-02-06 | 0 | 0 | 15 | 10 | 5 | 30 | 1576 |
-| DAY060 | 2027-02-07 | 0 | 0 | 15 | 10 | 5 | 30 | 1546 |
-| DAY061 | 2027-02-08 | 0 | 0 | 15 | 10 | 5 | 30 | 1516 |
-| DAY062 | 2027-02-09 | 0 | 0 | 15 | 10 | 5 | 30 | 1486 |
-| DAY063 | 2027-02-10 | 0 | 0 | 15 | 10 | 5 | 30 | 1456 |
-| DAY064 | 2027-02-11 | 0 | 0 | 15 | 10 | 5 | 30 | 1426 |
-| DAY065 | 2027-02-12 | 0 | 0 | 15 | 10 | 5 | 30 | 1396 |
-| DAY066 | 2027-02-13 | 0 | 0 | 15 | 10 | 5 | 30 | 1366 |
-| DAY067 | 2027-02-14 | 0 | 0 | 15 | 10 | 5 | 30 | 1336 |
-| DAY068 | 2027-02-15 | 0 | 0 | 15 | 10 | 5 | 30 | 1306 |
-| DAY069 | 2027-02-16 | 0 | 0 | 15 | 10 | 5 | 30 | 1276 |
-| DAY070 | 2027-02-17 | 0 | 0 | 15 | 10 | 5 | 30 | 1246 |
-| DAY071 | 2027-02-18 | 0 | 0 | 15 | 10 | 5 | 30 | 1216 |
-| DAY072 | 2027-02-19 | 0 | 0 | 15 | 10 | 5 | 30 | 1186 |
-| DAY073 | 2027-02-20 | 0 | 0 | 15 | 10 | 5 | 30 | 1156 |
-| DAY074 | 2027-02-21 | 0 | 0 | 15 | 10 | 5 | 30 | 1126 |
-| DAY075 | 2027-02-22 | 0 | 0 | 15 | 10 | 5 | 30 | 1096 |
-| DAY076 | 2027-02-23 | 0 | 0 | 15 | 10 | 5 | 30 | 1066 |
-| DAY077 | 2027-02-24 | 0 | 0 | 12 | 13 | 5 | 30 | 1036 |
-| DAY078 | 2027-02-25 | 0 | 0 | 0 | 18 | 12 | 30 | 1006 |
-| DAY079 | 2027-02-26 | 0 | 0 | 0 | 18 | 12 | 30 | 976 |
-| DAY080 | 2027-02-27 | 0 | 0 | 0 | 18 | 12 | 30 | 946 |
-| DAY081 | 2027-02-28 | 0 | 0 | 0 | 18 | 12 | 30 | 916 |
-| DAY082 | 2027-03-01 | 0 | 0 | 0 | 18 | 12 | 30 | 886 |
-| DAY083 | 2027-03-02 | 0 | 0 | 0 | 18 | 12 | 30 | 856 |
-| DAY084 | 2027-03-03 | 0 | 0 | 0 | 18 | 12 | 30 | 826 |
-| DAY085 | 2027-03-04 | 0 | 0 | 0 | 18 | 12 | 30 | 796 |
-| DAY086 | 2027-03-05 | 0 | 0 | 0 | 18 | 12 | 30 | 766 |
-| DAY087 | 2027-03-06 | 0 | 0 | 0 | 18 | 12 | 30 | 736 |
-| DAY088 | 2027-03-07 | 0 | 0 | 0 | 18 | 12 | 30 | 706 |
-| DAY089 | 2027-03-08 | 0 | 0 | 0 | 18 | 12 | 30 | 676 |
-| DAY090 | 2027-03-09 | 0 | 0 | 0 | 18 | 12 | 30 | 646 |
-| DAY091 | 2027-03-10 | 0 | 0 | 0 | 18 | 12 | 30 | 616 |
-| DAY092 | 2027-03-11 | 0 | 0 | 0 | 18 | 12 | 30 | 586 |
-| DAY093 | 2027-03-12 | 0 | 0 | 0 | 18 | 12 | 30 | 556 |
-| DAY094 | 2027-03-13 | 0 | 0 | 0 | 18 | 12 | 30 | 526 |
-| DAY095 | 2027-03-14 | 0 | 0 | 0 | 18 | 12 | 30 | 496 |
-| DAY096 | 2027-03-15 | 0 | 0 | 0 | 18 | 12 | 30 | 466 |
-| DAY097 | 2027-03-16 | 0 | 0 | 0 | 18 | 12 | 30 | 436 |
-| DAY098 | 2027-03-17 | 0 | 0 | 0 | 18 | 12 | 30 | 406 |
-| DAY099 | 2027-03-18 | 0 | 0 | 0 | 18 | 12 | 30 | 376 |
-| DAY100 | 2027-03-19 | 0 | 0 | 0 | 18 | 12 | 30 | 346 |
-| DAY101 | 2027-03-20 | 0 | 0 | 0 | 18 | 12 | 30 | 316 |
-| DAY102 | 2027-03-21 | 0 | 0 | 0 | 18 | 12 | 30 | 286 |
-| DAY103 | 2027-03-22 | 0 | 0 | 0 | 1 | 29 | 30 | 256 |
-| DAY104 | 2027-03-23 | 0 | 0 | 0 | 0 | 30 | 30 | 226 |
-| DAY105 | 2027-03-24 | 0 | 0 | 0 | 0 | 30 | 30 | 196 |
-| DAY106 | 2027-03-25 | 0 | 0 | 0 | 0 | 30 | 30 | 166 |
-| DAY107 | 2027-03-26 | 0 | 0 | 0 | 0 | 30 | 30 | 136 |
-| DAY108 | 2027-03-27 | 0 | 0 | 0 | 0 | 30 | 30 | 106 |
-| DAY109 | 2027-03-28 | 0 | 0 | 0 | 0 | 30 | 30 | 76 |
-| DAY110 | 2027-03-29 | 0 | 0 | 0 | 0 | 30 | 30 | 46 |
-| DAY111 | 2027-03-30 | 0 | 0 | 0 | 0 | 30 | 30 | 16 |
-| DAY112 | 2027-03-31 | 0 | 0 | 0 | 0 | 16 | 16 | 0 |
+4. [15232 Rectangles](https://acmicpc.net/problem/15232)
+5. [15680 연세대학교](https://acmicpc.net/problem/15680)
+6. [15962 새로운 시작](https://acmicpc.net/problem/15962)
+7. [15963 CASIO](https://acmicpc.net/problem/15963)
+8. [15964 이상한 기호](https://acmicpc.net/problem/15964)
+9. [16170 오늘의 날짜는?](https://acmicpc.net/problem/16170)
+10. [16394 홍익대학교](https://acmicpc.net/problem/16394)
+11. [16430 제리와 톰](https://acmicpc.net/problem/16430)
+12. [18096 Арифметическая магия](https://acmicpc.net/problem/18096)
+13. [18301 Rats](https://acmicpc.net/problem/18301)
+14. [18409 母音を数える (Counting Vowels)](https://acmicpc.net/problem/18409)
+15. [20254 Site Score](https://acmicpc.net/problem/20254)
+16. [20492 세금](https://acmicpc.net/problem/20492)
+17. [21300 Bottle Return](https://acmicpc.net/problem/21300)
+18. [21598 SciComLove](https://acmicpc.net/problem/21598)
+19. [22193 Multiply](https://acmicpc.net/problem/22193)
+20. [23234 The World Responds](https://acmicpc.net/problem/23234)
+21. [23235 The Fastest Sorting Algorithm In The World](https://acmicpc.net/problem/23235)
+22. [24078 余り (Remainder)](https://acmicpc.net/problem/24078)
+23. [24082 정육면체](https://acmicpc.net/problem/24082)
+24. [24086 키](https://acmicpc.net/problem/24086)
+25. [24262 알고리즘 수업 - 알고리즘의 수행 시간 1](https://acmicpc.net/problem/24262)
+26. [24309 РАВЕНСТВО](https://acmicpc.net/problem/24309)
+27. [24568 Cupcake Party](https://acmicpc.net/problem/24568)
+28. [24736 Football Scoring](https://acmicpc.net/problem/24736)
+29. [24883 자동완성](https://acmicpc.net/problem/24883)
+30. [24900 한별 찍기](https://acmicpc.net/problem/24900)
+31. [25083 새싹](https://acmicpc.net/problem/25083)
+32. [25311 UCPC에서 가장 쉬운 문제 번호는?](https://acmicpc.net/problem/25311)
+33. [25372 성택이의 은밀한 비밀번호](https://acmicpc.net/problem/25372)
+34. [26082 WARBOY](https://acmicpc.net/problem/26082)
+35. [26209 정보 가로채기](https://acmicpc.net/problem/26209)
+36. [26307 Correct](https://acmicpc.net/problem/26307)
+37. [26489 Gum Gum for Jay Jay](https://acmicpc.net/problem/26489)
+38. [26545 Mathematics](https://acmicpc.net/problem/26545)
+39. [26574 Copier](https://acmicpc.net/problem/26574)
+40. [26711 A+B](https://acmicpc.net/problem/26711)
+41. [26766 Serca](https://acmicpc.net/problem/26766)
+42. [27219 Робинзон Крузо](https://acmicpc.net/problem/27219)
+43. [27294 몇개고?](https://acmicpc.net/problem/27294)
+44. [27323 직사각형](https://acmicpc.net/problem/27323)
+45. [27324 ゾロ目 (Same Numbers)](https://acmicpc.net/problem/27324)
+46. [27327 시간](https://acmicpc.net/problem/27327)
+47. [27328 三方比較 (Three-Way Comparison)](https://acmicpc.net/problem/27328)
+48. [27331 2 桁の整数 (Two-digit Integer)](https://acmicpc.net/problem/27331)
+49. [27389 Metronome](https://acmicpc.net/problem/27389)
+50. [27433 팩토리얼 2](https://acmicpc.net/problem/27433)
+51. [27434 팩토리얼 3](https://acmicpc.net/problem/27434)
+52. [27889 특별한 학교 이름](https://acmicpc.net/problem/27889)
+53. [27959 초코바](https://acmicpc.net/problem/27959)
+54. [28113 정보섬의 대중교통](https://acmicpc.net/problem/28113)
+55. [28235 코드마스터 2023](https://acmicpc.net/problem/28235)
+56. [28444 HI-ARC=?](https://acmicpc.net/problem/28444)
+57. [28691 정보보호학부 동아리 소개](https://acmicpc.net/problem/28691)
+58. [28701 세제곱의 합](https://acmicpc.net/problem/28701)
+59. [28927 Киноманы](https://acmicpc.net/problem/28927)
+60. [28938 Конвейер](https://acmicpc.net/problem/28938)
+
+## DAY010 · Bronze V 56문제
+
+신규 55개와 DAY007 보류 10699 재시도 1개. CSV에서 10699는 최초 회차 유지. 각 문제의 Python 제한은 제출 전 확인.
+
+1. [29163 Счастье Мистера Бина](https://acmicpc.net/problem/29163)
+2. [29699 Welcome to SMUPC!](https://acmicpc.net/problem/29699)
+3. [29751 삼각형](https://acmicpc.net/problem/29751)
+4. [29863 Arno's Sleep Schedule](https://acmicpc.net/problem/29863)
+5. [30007 라면 공식](https://acmicpc.net/problem/30007)
+6. [30030 스위트콘 가격 구하기](https://acmicpc.net/problem/30030)
+7. [30087 진흥원 세미나](https://acmicpc.net/problem/30087)
+8. [30214 An Easy-Peasy Problem](https://acmicpc.net/problem/30214)
+9. [30224 Lucky 7](https://acmicpc.net/problem/30224)
+10. [30328 Java Warriors](https://acmicpc.net/problem/30328)
+11. [30664 Loteria Falha](https://acmicpc.net/problem/30664)
+12. [30676 이 별은 무슨 색일까](https://acmicpc.net/problem/30676)
+13. [31429 SUAPC 2023 Summer](https://acmicpc.net/problem/31429)
+14. [31450 Everyone is a winner](https://acmicpc.net/problem/31450)
+15. [31606 果物 (Fruit)](https://acmicpc.net/problem/31606)
+16. [31610 飴の袋詰め (Drops Packing)](https://acmicpc.net/problem/31610)
+17. [31611 火曜日 (Tuesday)](https://acmicpc.net/problem/31611)
+18. [31614 分 (Minutes)](https://acmicpc.net/problem/31614)
+19. [31654 Adding Trouble](https://acmicpc.net/problem/31654)
+20. [32154 SUAPC 2024 Winter](https://acmicpc.net/problem/32154)
+21. [32260 A + B](https://acmicpc.net/problem/32260)
+22. [32314 Christmas Tree Adapter](https://acmicpc.net/problem/32314)
+23. [32326 Conveyor Belt Sushi](https://acmicpc.net/problem/32326)
+24. [32384 사랑은 고려대입니다](https://acmicpc.net/problem/32384)
+25. [32458 Just Round Down](https://acmicpc.net/problem/32458)
+26. [32498 Call for Problems](https://acmicpc.net/problem/32498)
+27. [32775 가희와 4시간의 벽 1](https://acmicpc.net/problem/32775)
+28. [32929 UOS 문자열](https://acmicpc.net/problem/32929)
+29. [32951 AI 선도대학](https://acmicpc.net/problem/32951)
+30. [33161 鉛筆 2 (Pencils 2)](https://acmicpc.net/problem/33161)
+31. [33165 徒競走 (Footrace)](https://acmicpc.net/problem/33165)
+32. [33169 所持金 (Money On Me)](https://acmicpc.net/problem/33169)
+33. [33170 ブラックジャック (Blackjack)](https://acmicpc.net/problem/33170)
+34. [33178 Micromasters](https://acmicpc.net/problem/33178)
+35. [33515 노트북 세 대를 가지고 왔다](https://acmicpc.net/problem/33515)
+36. [33612 피갤컵](https://acmicpc.net/problem/33612)
+37. [33701 새천년관](https://acmicpc.net/problem/33701)
+38. [34052 체육은 수학과목 입니다 2](https://acmicpc.net/problem/34052)
+39. [34217 찾아오시는 길](https://acmicpc.net/problem/34217)
+40. [34281 Class Photo](https://acmicpc.net/problem/34281)
+41. [34297 Parking Pandemonium](https://acmicpc.net/problem/34297)
+42. [34362 Above](https://acmicpc.net/problem/34362)
+43. [34411 M-Climb](https://acmicpc.net/problem/34411)
+44. [34412 13 Floors](https://acmicpc.net/problem/34412)
+45. [34424 Flatter Land](https://acmicpc.net/problem/34424)
+46. [34443 Hack-a-Holics](https://acmicpc.net/problem/34443)
+47. [34446 E-Days Ore Cart Pull](https://acmicpc.net/problem/34446)
+48. [34454 Roller Coaster Ride](https://acmicpc.net/problem/34454)
+49. [34665 가희와 교통 요금](https://acmicpc.net/problem/34665)
+50. [34691 대전과학고등학교를 사랑하십니까?](https://acmicpc.net/problem/34691)
+51. [34721 역사를 걸으면 동국이 보이고](https://acmicpc.net/problem/34721)
+52. [34813 공통교육과정](https://acmicpc.net/problem/34813)
+53. [34849 이중 반복문](https://acmicpc.net/problem/34849)
+54. [34921 덕후](https://acmicpc.net/problem/34921)
+55. [34945 채플이 너무해](https://acmicpc.net/problem/34945)
+56. [10699 오늘 날짜](https://acmicpc.net/problem/10699)
 
 <details><summary>이전 계획 및 도구 이력 (적용 종료)</summary>
 
