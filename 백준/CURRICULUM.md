@@ -69,3 +69,10 @@ DAY001~002는 각각 15문제 학습 완료(사용자 정답 확인). DAY003~005
 - 전체 데이터 확보 후 해당 시점의 BOJ 원본 ID·제목·레벨·출처·전체 건수 검증 및 고정.
 - 후속 배정 도구 사용: `python tools/assign_curriculum.py verified_boj_bronze.csv --expected-count N` (백준 폴더에서 실행, N은 확인된 전체 건수). 입력: source,problem_id,title,level. source는 BOJ, level은 1~5. 선택 컬럼 prior_ac,python_status. 출력은 generated/에 분리하며 기존 기록 자동 덮어쓰기 없음.
 - 도구 실행 후 기존 기록과 비교 검토하여 채택. 현재 전체 입력 미확보 및 실행 검증 미완료.
+
+## DAY008 이후 운영 기록
+
+- DAY008: Bronze V 12문제 배정 및 전부 정답 확인 (2026-12-17 종료 기록). [리뷰](DAY008/review.md)
+- DAY009: Bronze V 미배정·미해결 우선. 일일 12문제를 기본으로 실제 학습 시간에 따라 조정.
+- DAY005~007 누락 기록 복구 및 solved.ac 전체 목록 확인 전 전수 완료 선언 금지.
+- DAY008에서 해결한 12개 고유 문제 번호는 CSV 반영, 재출제 제외.
