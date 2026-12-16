@@ -53,12 +53,12 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 11283,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11283
 15700,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/15700
 27110,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/27110
-2455,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2455
-2476,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2476
-2490,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2490
-1212,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1212
-1225,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1225
-1145,,5,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1145
+2455,"지능형 기차",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2455
+2476,"주사위 게임",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2476
+2490,"윷놀이",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2490
+1212,"8진수 2진수",4,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1212
+1225,"이상한 곱셈",4,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1225
+1145,"적어도 대부분의 배수",5,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1145
 5522,"카드 게임",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5522
 5717,"상근이의 친구들",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5717
 8393,"합",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8393
@@ -68,12 +68,12 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 28352,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/28352
 5575,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5575
 29807,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/29807
-2501,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2501
-2506,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2506
+2501,"약수 구하기",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2501
+2506,"점수계산",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2506
 2525,,3,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2525
-1233,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1233
+1233,"주사위",4,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1233
 1252,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1252
-1157,,5,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1157
+1157,"단어 공부",5,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1157
 11021,"A+B - 7",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/11021
 11022,"A+B - 8",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/11022
 11382,"꼬마 정민",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/11382
@@ -117,3 +117,23 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 10950,"A+B - 3",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10950
 10951,"A+B - 4",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10951
 10952,"A+B - 5",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10952
+10718,"We love kriii",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/10718
+14581,"팬들에게 둘러싸인 홍준",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/14581
+15000,"CAPS",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15000
+15232,"Rectangles",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15232
+15680,"연세대학교",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15680
+15962,"새로운 시작",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15962
+15963,"CASIO",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15963
+15964,"이상한 기호",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/15964
+16394,"홍익대학교",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/16394
+16430,"제리와 톰",1,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/16430
+1264,"모음의 개수",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1264
+2083,"럭비 클럽",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2083
+2439,"별 찍기 - 2",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2439
+2440,"별 찍기 - 3",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2440
+2530,"인공지능 시계",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2530
+2752,"세수정렬",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2752
+3046,"R2",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/3046
+4299,"AFC 윔블던",2,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/4299
+2442,"별 찍기 - 5",3,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/2442
+1009,"분산처리",4,DAY009,assigned,unconfirmed,no,unknown,solvedac_20261217,https://acmicpc.net/problem/1009
