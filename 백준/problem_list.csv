@@ -34,16 +34,16 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 2739,"구구단",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2739
 2741,"N 찍기",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2741
 2742,"기찍 N",1,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2742
-13752,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/13752
-10768,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/10768
-11943,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/11943
-14924,,2,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/14924
-1247,,3,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1247
-1703,,3,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1703
-2441,,3,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/2441
-1159,,4,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1159
-1173,,4,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1173
-1110,,5,DAY003,draft,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1110
+13752,"히스토그램",2,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/13752
+10768,"특별한 날",2,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10768
+11943,"파일 옮기기",2,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/11943
+14924,"폰 노이만과 파리",2,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/14924
+1247,"부호",3,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1247
+1703,"생장점",3,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1703
+2441,"별 찍기 - 4",3,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2441
+1159,"농구 경기",4,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1159
+1173,"운동",4,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1173
+1110,"더하기 사이클",5,DAY003,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/1110
 2744,"대소문자 바꾸기",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2744
 2753,"윤년",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2753
 3003,"킹, 퀸, 룩, 비숍, 나이트, 폰",1,DAY004,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/3003
@@ -59,11 +59,11 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 1212,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1212
 1225,,4,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1225
 1145,,5,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/1145
-5522,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5522
-5717,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5717
-8393,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/8393
-9086,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9086
-9498,,1,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/9498
+5522,"카드 게임",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5522
+5717,"상근이의 친구들",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5717
+8393,"합",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8393
+9086,"문자열",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/9086
+9498,"시험 성적",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/9498
 31867,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/31867
 28352,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/28352
 5575,,2,,deferred,unconfirmed,unknown,unknown,unverified,https://acmicpc.net/problem/5575
@@ -86,3 +86,34 @@ problem_id,title,level,day,assignment_status,study_status,prior_ac,python_status
 14928,"큰 수 (BIG)",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/14928
 15727,"조별과제를 하려는데 조장이 사라졌다",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/15727
 15733,"나는 누구인가",1,DAY008,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/15733
+1809,"Moo",1,DAY005,assigned,accepted,unknown,restricted,unverified,https://acmicpc.net/problem/1809
+2393,"Rook",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/2393
+3733,"Shares",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/3733
+5337,"웰컴",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5337
+5338,"마이크로소프트 로고",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5338
+5339,"콜센터",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5339
+5341,"Pyramids",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/5341
+6840,"Who is in the middle?",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/6840
+7287,"등록",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/7287
+7891,"Can you add this?",1,DAY005,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/7891
+8370,"Plane",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8370
+8437,"Julka",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8437
+8545,"Zadanie próbne",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8545
+8871,"Zadanie próbne 2",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/8871
+9316,"Hello Judge",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/9316
+9653,"스타워즈 로고",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/9653
+9654,"나부 함대 데이터",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/9654
+10170,"NFC West vs North",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10170
+10171,"고양이",1,DAY006,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10171
+10172,"개",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10172
+10189,"Hook",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10189
+10430,"나머지",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10430
+10699,"오늘 날짜",1,DAY007,assigned,on_hold,unknown,unknown,unverified,https://acmicpc.net/problem/10699
+10757,"큰 수 A+B",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10757
+10807,"개수 세기",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10807
+10869,"사칙연산",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10869
+10871,"X보다 작은 수",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10871
+10926,"??!",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10926
+10950,"A+B - 3",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10950
+10951,"A+B - 4",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10951
+10952,"A+B - 5",1,DAY007,assigned,accepted,unknown,accepted,unverified,https://acmicpc.net/problem/10952
