@@ -1,4 +1,20 @@
-# 학습 진행 현황
+# solved.ac ALL SOLVE · 브론즈 전수 학습
+
+[solved.ac 올 솔브](https://solved.ac/ko/achievements?category=allsolve) · 2026-12-17 계정 확인 · 전체 20개 중 1개 달성
+
+| 단계 | 공식 진행 | 남은 문제 | 회차 | 하루 목표 |
+|---|---:|---:|---|---:|
+| Bronze V | 달성 | 0 | DAY010까지 | 완료 |
+| [Bronze IV](https://solved.ac/ko/problems?q=*2+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 19 / 411 | 392 | DAY011~015 | 78~79 |
+| [Bronze III](https://solved.ac/ko/problems?q=*3+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 18 / 842 | 824 | DAY016~027 | 68~69 |
+| [Bronze II](https://solved.ac/ko/problems?q=*4+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 14 / 1030 | 1016 | DAY028~043 | 63~64 |
+| [Bronze I](https://solved.ac/ko/problems?q=*5+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 4 / 881 | 877 | DAY044~060 | 51~52 |
+
+**잔여 3,109문제** · DAY011부터 Bronze IV → III → II → I. 각 단계의 공식 달성 표시를 확인한 뒤 다음 단계로 이동한다. 계정 업적과 저장소의 학습 정답 수는 별도로 관리한다.
+
+DAY011 목표는 B4 79문제. [일자별 계획](CURRICULUM.md)과 [문제별 기록](problem_list.csv) 참고.
+
+## 회차별 학습 이력
 
 기준: 2026-12-17 / 사용자 정답 보고 및 이전 대화 복구 기준. 계정 전체 정답 수와 별도.
 
@@ -19,8 +35,7 @@
 - DAY008까지 배정 난이도별: B5 67, B4 12, B3 9, B2 6, B1 3. 최신 난이도 미검증.
 - DAY003~007 리뷰 및 정답 기록 복구. 코드 원문/인용 17개 신규 보존. 나머지는 원문 미확보로 각 리뷰 명시.
 - 10699 보류, 1809 Python 제한(Golfscript 정답).
-- 2026-12-17 개편 기준 미해결 3,106개 중 DAY009 신규 해결 60개(사용자 정답 보고). 학습 누적 157개(Python 156, Golfscript 1). 잔여 3,046개: B5 56 / B4 355 / B3 801 / B2 984 / B1 850. 과거 정답 97개는 재차 차감하지 않음. 실시간 solved.ac 및 스트릭 재검증 미실시.
-- DAY009~060 총 52회 예상 (보류 별도). 난이도별 완료 후 다음 단계로 이동. [일자별 계획 및 B5 배정](CURRICULUM.md) 참고.
+
 - 기존 42/212 업적 및 75개 후보 집계는 과거 기록으로만 보존.
 
 - [DAY001 리뷰](DAY001/review.md)
@@ -38,8 +53,7 @@
 
 - B5 55/56 정답(98.21%), 10699 재시도 보류. B4 선행 2439 정답으로 다음 회차 중복 제외.
 - 신규 정답 총 56개(Python 55, C++17 1), 고유 학습 누적 213개(Python 211, C++17 1, Golfscript 1).
-- 개편 기준 3,106개 중 116개 해결(3.73%), 잔여 2,990개: B5 1 / B4 354 / B3 801 / B2 984 / B1 850. 사용자 보고 기준이며 solved.ac 실시간 목록과 스트릭 미검증.
-- DAY011: 10699는 보류 목록에 유지하고 B4 70개 신규 목표(이전 71개 중 2439 선행 해결 반영); 실제 최신 미해결 목록 대조 후 확정.
+
 - Python 제한 문제는 사용자 요청에 따라 지원 언어로 해결 가능. 32260은 C++17 정답, Python 제한 상태 유지.
 - [DAY010 리뷰](DAY010/review.md), 코드 56개(29863, 2439 실제 제출 버전 미확인; 참고 코드 보존).
 
