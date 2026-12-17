@@ -1,18 +1,18 @@
-# solved.ac ALL SOLVE · 브론즈 전수 학습
+# 실버 전수 학습 · DAY011부터 백준만 진행
 
-[solved.ac 올 솔브](https://solved.ac/ko/achievements?category=allsolve) · 2026-12-17 계정 확인 · 전체 20개 중 1개 달성
+2026-12-17 기준 [올 솔브](https://solved.ac/ko/achievements?category=allsolve) 대상 중 BOJ 미해결 5,202개. 실버 V부터 한 단계씩 진행하며 해당 단계의 백준 잔여량이 0이면 다음 단계로 이동한다. 전체 저지 공식 업적은 별도 확인한다. 브론즈 IV~I 일정은 보류한다.
 
-| 단계 | 공식 진행 | 남은 문제 | 회차 | 하루 목표 |
-|---|---:|---:|---|---:|
-| Bronze V | 달성 | 0 | DAY010까지 | 완료 |
-| [Bronze IV](https://solved.ac/ko/problems?q=*2+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 19 / 411 | 392 | DAY011~015 | 78~79 |
-| [Bronze III](https://solved.ac/ko/problems?q=*3+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 18 / 842 | 824 | DAY016~027 | 68~69 |
-| [Bronze II](https://solved.ac/ko/problems?q=*4+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 14 / 1030 | 1016 | DAY028~043 | 63~64 |
-| [Bronze I](https://solved.ac/ko/problems?q=*5+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved) | 4 / 881 | 877 | DAY044~060 | 51~52 |
+| 난이도 | BOJ 미해결 | 하루 목표안 |
+|---|---:|---:|
+| [Silver V](https://solved.ac/ko/problems?q=*6+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 956 | 30 |
+| [Silver IV](https://solved.ac/ko/problems?q=*7+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 942 | 25 |
+| [Silver III](https://solved.ac/ko/problems?q=*8+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1204 | 20 |
+| [Silver II](https://solved.ac/ko/problems?q=*9+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1027 | 15 |
+| [Silver I](https://solved.ac/ko/problems?q=*10+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1073 | 10 |
 
-**잔여 3,109문제** · DAY011부터 Bronze IV → III → II → I. 각 단계의 공식 달성 표시를 확인한 뒤 다음 단계로 이동한다. 계정 업적과 저장소의 학습 정답 수는 별도로 관리한다.
+## DAY011 · Silver V
 
-DAY011 목표는 B4 79문제. [일자별 계획](CURRICULUM.md)과 [문제별 기록](problem_list.csv) 참고.
+[30문제 배정](CURRICULUM.md) · 정답 확인 0개 · [문제별 기록](problem_list.csv)
 
 ## 회차별 학습 이력
 
