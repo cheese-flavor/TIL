@@ -1,3 +1,52 @@
+# 실버 전수 학습 · DAY011부터 백준만 진행
+
+2026-12-17 기준 [올 솔브](https://solved.ac/ko/achievements?category=allsolve) 대상 중 BOJ 미해결 5,202개. 실버 V부터 한 단계씩 진행하며 해당 단계의 백준 잔여량이 0이면 다음 단계로 이동한다. 전체 저지 공식 업적은 별도 확인한다. 브론즈 IV~I 일정은 보류한다.
+
+| 난이도 | BOJ 미해결 | 하루 목표안 |
+|---|---:|---:|
+| [Silver V](https://solved.ac/ko/problems?q=*6+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 956 | 30 |
+| [Silver IV](https://solved.ac/ko/problems?q=*7+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 942 | 25 |
+| [Silver III](https://solved.ac/ko/problems?q=*8+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1204 | 20 |
+| [Silver II](https://solved.ac/ko/problems?q=*9+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1027 | 15 |
+| [Silver I](https://solved.ac/ko/problems?q=*10+-s%40%24me+-w%3F+o%3F&solvable=true&rated=true&solved=unsolved&oj=boj) | 1073 | 10 |
+
+매 회차 채점 가능·레이팅 가능·안 푼 문제·BOJ 조건으로 재조회하고 학습 이력과 중복을 제거한다. 이월 우선, 이후 번호 오름차순. 첫 3회 소요 시간과 독립 해결률을 보고 분량을 조정한다. 문제 유형은 미리 공개하지 않고 직접 작성한 풀이와 정답을 확인한 후 다음 문제로 진행한다. 제출 제한은 별도 기록하고 종료 시 코드·리뷰·진도를 동기화한다.
+
+## DAY011 · Silver V 30문제
+
+1. [1010 다리 놓기](https://acmicpc.net/problem/1010)
+2. [1094 막대기](https://acmicpc.net/problem/1094)
+3. [1181 단어 정렬](https://acmicpc.net/problem/1181)
+4. [1193 분수찾기](https://acmicpc.net/problem/1193)
+5. [1251 단어 나누기](https://acmicpc.net/problem/1251)
+6. [1268 임시 반장 정하기](https://acmicpc.net/problem/1268)
+7. [1308 D-Day](https://acmicpc.net/problem/1308)
+8. [1312 소수](https://acmicpc.net/problem/1312)
+9. [1316 그룹 단어 체커](https://acmicpc.net/problem/1316)
+10. [1340 연도 진행바](https://acmicpc.net/problem/1340)
+11. [1343 폴리오미노](https://acmicpc.net/problem/1343)
+12. [1380 귀걸이](https://acmicpc.net/problem/1380)
+13. [1384 메시지](https://acmicpc.net/problem/1384)
+14. [1402 아무래도이문제는A번난이도인것같다](https://acmicpc.net/problem/1402)
+15. [1417 국회의원 선거](https://acmicpc.net/problem/1417)
+16. [1418 K-세준수](https://acmicpc.net/problem/1418)
+17. [1427 소트인사이드](https://acmicpc.net/problem/1427)
+18. [1436 영화감독 숌](https://acmicpc.net/problem/1436)
+19. [1439 뒤집기](https://acmicpc.net/problem/1439)
+20. [1475 방 번호](https://acmicpc.net/problem/1475)
+21. [1476 날짜 계산](https://acmicpc.net/problem/1476)
+22. [1531 투명](https://acmicpc.net/problem/1531)
+23. [1543 문서 검색](https://acmicpc.net/problem/1543)
+24. [1652 누울 자리를 찾아라](https://acmicpc.net/problem/1652)
+25. [1676 팩토리얼 0의 개수](https://acmicpc.net/problem/1676)
+26. [1769 3의 배수](https://acmicpc.net/problem/1769)
+27. [1789 수들의 합](https://acmicpc.net/problem/1789)
+28. [1813 논리학 교수](https://acmicpc.net/problem/1813)
+29. [1817 짐 챙기는 숌](https://acmicpc.net/problem/1817)
+30. [1996 지뢰 찾기](https://acmicpc.net/problem/1996)
+
+<details><summary>이전 브론즈 계획 및 풀이 이력 · 일정 적용 종료</summary>
+
 # solved.ac ALL SOLVE · 브론즈 전수 학습
 
 [solved.ac 올 솔브](https://solved.ac/ko/achievements?category=allsolve) · 2026-12-17 계정 확인 · 전체 20개 중 1개 달성
@@ -306,6 +355,9 @@ DAY001~002는 각각 15문제 학습 완료(사용자 정답 확인). DAY003~005
 - DAY008에서 해결한 12개 고유 문제 번호는 CSV 반영, 재출제 제외.
 
 - DAY009 잠정 배정(2026-12-17): 15740, 15962, 15963, 15964, 16170, 16394, 16430, 18096, 18108, 18301, 18409, 20254, 20492, 21300, 21598, 22193, 23234, 23235, 24078, 24082, 24262, 24309, 24568, 24736. 백준 Bronze V 공개 문제집을 참고하고 기존 CSV 및 확인 가능한 회차 번호와 대조. solved.ac 최신 개별 레벨 및 계정 전체 기해결 여부는 미검증. 기해결/제한 발견 시 교체.
+
+
+</details>
 
 
 </details>
